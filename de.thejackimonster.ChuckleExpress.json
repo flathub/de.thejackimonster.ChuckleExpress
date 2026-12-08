@@ -26,8 +26,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/TheJackiMonster/chuckle-express.git",
-					"tag": "v1.0.1",
-					"commit": "c2fce0c0094b0cb7922e02f9f92a5f4be86a1b7e",
+					"tag": "v1.0.1-fix-license",
+					"commit": "fcc33d05adc098a5ab7557eb41ffc63747409c27",
 					"x-checker-data": {
 						"type": "git",
 						"tag-pattern": "^v([\\d.]+)[a-z-]*$",
